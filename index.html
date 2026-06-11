@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GamPin - Multinversiones</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Fondo decorativo con blobs animados -->
+    <div class="bg-blob blob-1"></div>
+    <div class="bg-blob blob-2"></div>
+    <div class="bg-blob blob-3"></div>
+    <div class="bg-grid"></div>
+
+    <!-- Contenedor principal full-screen -->
+    <div class="app-container">
+
+        <!-- Panel lateral izquierdo: perfil -->
+        <aside class="profile-sidebar">
+            <div class="sidebar-inner">
+                <div class="avatar-ring">
+                    <div class="avatar-container">
+                        <img
+                            src="img/persona.webp"
+                            alt="Foto de Mariela Pineda"
+                            class="avatar-img"
+                        >
+                    </div>
+                    <div class="avatar-status"></div>
+                </div>
+                <h1 class="profile-name">Mariela Pineda</h1>
+                <p class="profile-title">Gerente de Ventas</p>
+                <p class="profile-company">GamPin - Multinversiones</p>
+
+                <div class="sidebar-divider"></div>
+
+                <!-- Iconos de redes sociales -->
+                <nav class="social-row" aria-label="Redes sociales">
+                    <a href="#" class="social-icon" data-social="facebook" aria-label="Facebook">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="#" class="social-icon" data-social="instagram" aria-label="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="#" class="social-icon" data-social="linkedin" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="mailto:gampinmultinversiones@gmail.com" class="social-icon" data-social="email" aria-label="Correo electrónico">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <a href="#" class="social-icon" data-social="tiktok" aria-label="TikTok">
+                        <i class="fab fa-tiktok"></i>
+                    </a>
+                </nav>
+
+                <!-- Botón WhatsApp grande en sidebar -->
+                <a href="https://wa.me/+50360310146?text=Hola%20GamPin - Multinversiones,%20me%20comunico%20desde%20tu%20Tarjeta%20virtual" target="_blank" rel="noopener" class="sidebar-whatsapp" aria-label="Contactar por WhatsApp">
+                    <i class="fab fa-whatsapp"></i>
+                    <span>WhatsApp</span>
+                </a>
+
+                <div class="sidebar-footer">
+                    <div class="qr-hint">
+                        <i class="fas fa-qrcode"></i>
+                        <span>Comparte esta Tarjeta</span>
+                    </div>
+                    <p class="footer-credit">&copy; LaraDev &middot; 2026</p>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Panel derecho: contenido -->
+        <main class="content-area">
+            <div class="content-inner">
+
+                <!-- Navegación por pestañas -->
+                <div class="tabs-nav">
+                    <button class="tab-btn active" data-tab="datos">
+                        <i class="fas fa-address-card"></i>
+                        <span>Datos</span>
+                    </button>
+                    <button class="tab-btn" data-tab="servicios">
+                        <i class="fas fa-briefcase"></i>
+                        <span>Quienes Somos</span>
+                    </button>
+                    <button class="tab-btn" data-tab="galeria">
+                        <i class="fas fa-images"></i>
+                        <span>Galería</span>
+                    </button>
+                </div>
+
+                <!-- Contenido de pestañas -->
+                <div class="tabs-content">
+
+                    <!-- Pestaña: Datos -->
+                    <section class="tab-panel active" id="panel-datos">
+                        <div class="info-grid">
+                            <div class="info-card" data-copy="+503 6031 0146">
+                                <div class="info-icon">
+                                    <i class="fas fa-phone"></i>
+                                </div>
+                                <div class="info-text">
+                                    <span class="info-label">Telefono</span>
+                                    <a href="tel:+50360310146" class="info-value">+503 6031 0146</a>
+                                </div>
+                                <button class="copy-btn" aria-label="Copiar teléfono">
+                                    <i class="far fa-copy"></i>
+                                </button>
+                            </div>
+
+                            <div class="info-card" data-copy="gampinmultinversiones@gmail.com">
+                                <div class="info-icon">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div class="info-text">
+                                    <span class="info-label">Correo Electrónico</span>
+                                    <a href="mailto:gampinmultinversiones@gmail.com" class="info-value">gampinmultinversiones@gmail.com</a>
+                                </div>
+                                <button class="copy-btn" aria-label="Copiar correo">
+                                    <i class="far fa-copy"></i>
+                                </button>
+                            </div>
+
+                            <div class="info-card" data-copy="https://">
+                                <div class="info-icon">
+                                    <i class="fas fa-globe"></i>
+                                </div>
+                                <div class="info-text">
+                                    <span class="info-label">Sitio Web</span>
+                                    <a href="https://" target="_blank" rel="noopener" class="info-value">ejemplo.com</a>
+                                </div>
+                                <button class="copy-btn" aria-label="Copiar Sitio Web">
+                                    <i class="far fa-copy"></i>
+                                </button>
+                            </div>
+
+                            <div class="info-card" data-copy="Quezaltepeque, La Libertad">
+                                <div class="info-icon">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div class="info-text">
+                                    <span class="info-label">Dirección</span>
+                                    <span class="info-value">Quezaltepeque, La Libertad</span>
+                                </div>
+                                <button class="copy-btn" aria-label="Copiar Dirección">
+                                    <i class="far fa-copy"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Botón de acción -->
+                        <div class="action-row">
+                            <button class="btn-primary" id="btn-contact">
+                                <i class="fas fa-user-plus"></i>
+                                Agregar a Contactos
+                            </button>
+                        </div>
+                    </section>
+
+                    <!-- Pestaña: Servicios -->
+                    <section class="tab-panel" id="panel-servicios">
+                        <div class="services-grid">
+                            <div class="service-card">
+                                <div class="service-icon-wrap">
+                                    <i class="fas fa-laptop-code"></i>
+                                </div>
+                                <div class="service-info">
+                                    <h3>Mision</h3>
+                                    <p>"Nuestra misión es ofrecer una selección diversa y de alta calidad de libros, 
+                                        materiales de arte y artículos de escritura. Nos comprometemos a proporcionar 
+                                        un servicio excepcional y accesible, fomentando la lectura, la expresión artística 
+                                        y el aprendizaje continuo en todas las edades.".</p>
+                                </div>
+                            </div>
+                            <div class="service-card">
+                                <div class="service-icon-wrap">
+                                    <i class="fas fa-users-cog"></i>
+                                </div>
+                                <div class="service-info">
+                                    <h3>Vision</h3>
+                                    <p>​"Convertirnos en el punto de encuentro preferido de nuestra comunidad, 
+                                        donde cada persona encuentre la inspiración y los recursos necesarios para explorar su creatividad, 
+                                        expandir su conocimiento y conectarse con historias que transformen vidas.".</p>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Pestaña: Galería -->
+                    <section class="tab-panel" id="panel-galeria">
+                        <div class="gallery-grid">
+                            <div class="gallery-item" style="--delay: 0">
+                                <img src="img/arteypintura.webp" alt="Arte y Pintura" loading="lazy">
+                                <div class="gallery-overlay">
+                                    <span>Arte y Pintura</span>
+                                </div>
+                            </div>
+                            <div class="gallery-item" style="--delay: 1">
+                                <img src="img/articulosescolares.webp" alt="Articulos Escolares" loading="lazy">
+                                <div class="gallery-overlay">
+                                    <span>Articulos Escolares</span>
+                                </div>
+                            </div>
+                            <div class="gallery-item" style="--delay: 2">
+                                <img src="img/libros.webp" alt="Libros" loading="lazy">
+                                <div class="gallery-overlay">
+                                    <span>Libros</span>
+                                </div>
+                            </div>
+                            <div class="gallery-item" style="--delay: 3">
+                                <img src="img/regalos.webp" alt="Regalos" loading="lazy">
+                                <div class="gallery-overlay">
+                                    <span>Regalos</span>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Toast de notificación -->
+    <div class="toast" id="toast" role="alert" aria-live="polite">
+        <i class="fas fa-check-circle"></i>
+        <span id="toast-msg">Copiado al Portapapeles</span>
+    </div>
+
+    <!-- Modal de vista previa de galería -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Vista de Imagen">
+        <button class="lightbox-close" id="lightbox-close" aria-label="Cerrar Imagen">
+            <i class="fas fa-times"></i>
+        </button>
+        <img src="" alt="" class="lightbox-img" id="lightbox-img">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
