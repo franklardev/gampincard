@@ -104,13 +104,13 @@ document.addEventListener('DOMContentLoaded', () => {
         const vcard = [
             'BEGIN:VCARD',
             'VERSION:3.0',
-            'FN:Mariela Pineda',
-            'N:Pineda;Mariela;;;',
-            'TITLE:Gerente de Ventas',
+            'FN:GamPint - Multinversiones',
+            'N:Multinversiones;Gampin;;;',
+            'TITLE:Todo en Libreria y mucho mas...',
             'ORG:GamPin - Multinversiones',
             'TEL;TYPE=WORK,VOICE:+50360310146',
             'EMAIL;TYPE=WORK:gampinmultinversiones@gmail.com',
-            'URL:https://ejemplo.com',
+            'URL:https://www.facebook.com/share/1DnEZ4Zoyb/',
             'ADR;TYPE=WORK:;;Quezaltepeque;La Libertad;;;;',
             'NOTE:Tarjeta virtual Digital',
             'END:VCARD'
@@ -121,7 +121,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
         const link = document.createElement('a');
         link.href = url;
-        link.download = 'Mariela_Pineda.vcf';
+        link.download = 'GamPin.vcf';
         document.body.appendChild(link);
         link.click();
         document.body.removeChild(link);
